@@ -11,6 +11,8 @@
     </summary>
     <ul>
       <li><a href=""> 개선된 UX Writing</a></li>
+    </ul>
+  </details>
 <h2>🛠 Develop </h2>
   <ul>
     <li><a href=""> 📲 CRUD</a></li>
