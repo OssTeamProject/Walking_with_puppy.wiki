@@ -1,8 +1,8 @@
 <h1><a href="https://github.com/OssTeamProject/Walking_with_puppy/wiki">Home</a></h1>
 <h2>📝 Plan </h2>
   <ul>
-    <li><a href=""> ⛳️ service</a></li>
-    <li><a href=""> 🙋🏻‍♀️ role</a></li>
+    <li><a href="https://github.com/OssTeamProject/Walking_with_puppy/wiki/service"> ⛳️ service</a></li>
+    <li><a href="https://github.com/OssTeamProject/Walking_with_puppy/wiki/role"> 🙋🏻‍♀️ role</a></li>
   </ul>
 <h2>🎨 Design </h2>
   <details>
