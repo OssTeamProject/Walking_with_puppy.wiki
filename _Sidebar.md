@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/OssTeamProject/Walking_with_puppy/wiki/Welcome-to-Walking_with_Puppy's-Wiki-Page-%F0%9F%8C%9E">Home</a></h1>
+<h1><a href="https://github.com/OssTeamProject/Walking_with_puppy/wiki">Home</a></h1>
 <h2>📝 Plan </h2>
   <ul>
     <li><a href="https://github.com/OssTeamProject/Walking_with_puppy/wiki/service"> ⛳️ service</a></li>
