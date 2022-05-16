@@ -1,6 +1,6 @@
 <h1><a href="https://github.com/OssTeamProject/Walking_with_puppy/wiki">Home</a></h1>
 <h2>📝 Plan </h2>
-[⛳️ service](https://github.com/OssTeamProject/Walking_with_puppy/wiki/service){: .btn .btn--primary }
+[⛳️ service]("https://github.com/OssTeamProject/Walking_with_puppy/wiki/service"){: .btn .btn--primary }
   <ul>
     <li><a href="https://github.com/OssTeamProject/Walking_with_puppy/wiki/service"> ⛳️ service</a></li>
     <li><a href="https://github.com/OssTeamProject/Walking_with_puppy/wiki/role"> 🙋🏻‍♀️ role</a></li>
