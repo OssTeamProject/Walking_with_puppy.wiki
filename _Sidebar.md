@@ -10,13 +10,13 @@
       🪄 UX writing
     </summary>
     <ul>
-      <li><a href=""> 개선된 UX Writing</a></li>
+      <li><a href="https://github.com/OssTeamProject/Walking_with_puppy/wiki/ux-writing"> 개선된 UX Writing</a></li>
     </ul>
   </details>
 <h2>🛠 Develop </h2>
   <ul>
     <li><a href="https://github.com/OssTeamProject/Walking_with_puppy/wiki/crud"> 📲 CRUD</a></li>
-    <li><a href=""> 🗂 다중 데이터 관리</a></li>
+    <li><a href="https://github.com/OssTeamProject/Walking_with_puppy/wiki/multiple-data-managing"> 🗂 다중 데이터 관리</a></li>
     <li><a href=""> 🗄 Load & Save</a></li>
     <li><a href=""> 🔍 Search</a></li>
   </ul>  
